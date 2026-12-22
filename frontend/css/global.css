@@ -1,0 +1,75 @@
+@font-face {
+    font-family: 'Inter';
+    src: url('../assets/fonts/InterVariable.woff2') format('woff2');
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root
+{
+    /* Paleta de Cores */
+    --fonte: "Inter", system-ui, sans-serif;
+    --cor-fundo: #1E1A1F;
+    --cor-fundo-destaque: #625F62;
+    --cor-primaria: #FF5722;
+    --cor-destaque: #2D9CBD;
+    --cor-texto-primario: #EDEDED;
+    --cor-texto-secundario: #A9A3AA;
+    --cor-borda: #868186;
+
+    /* Bordas */
+    --borda: 1px solid var(--cor-borda);
+    --radius-card-grande: 12px;
+    --radius-card-pequeno: 8px;
+    --radius-nav: 30px;
+}
+
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body
+{
+    font-family: var(--fonte);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background: var(--cor-fundo);
+    color: var(--cor-texto-primario);
+}
+
+h1
+{
+    font-size: 18px;
+    font-weight: 700;
+}
+
+h2
+{
+    font-size: 16px;
+    font-weight: 500;
+}
+
+a
+{
+    font: inherit;
+    text-decoration: none;
+}
+
+img
+{
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+button
+{
+    font: inherit;
+    cursor: pointer;
+}
+
