@@ -1,0 +1,77 @@
+.conteudo
+{
+    padding: 30px 15px;
+}
+
+.cabecalho-info-perfil
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: clamp(5px, 1vw, 10px);
+}
+
+.info-usuario
+{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.foto-perfil
+{
+   background-color: var(--cor-primaria);
+   width: 80px;
+   height: 80px;
+   border-radius: 50%;
+   overflow: hidden;
+   flex-shrink: 0;
+}
+
+.dados-usuario
+{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.dados-usuario .nome-usuario
+{
+    font-size: 1.2em;
+}
+
+.dados-usuario .email-usuario
+{
+    color: var(--cor-texto-secundario);
+}
+
+.btn-editar-perfil
+{
+    border-radius: 50%;
+    padding: clamp(8px, 2vw, 14px) clamp(10px, 1vw, 20px);
+
+    width: 40px;
+    height: 40px;
+}
+
+.resumo-perfil
+{
+    display: flex;
+    flex-direction: column;
+
+    border-top: var(--borda);
+    border-bottom: var(--borda);
+
+    padding: 20px 0px;
+    gap: 15px;
+
+    margin: 25px 0px;
+}
+
+.area-cartoes
+{
+    display: flex;
+    gap: 12px;
+    width: 100%;
+    flex-wrap: wrap;
+}

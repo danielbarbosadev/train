@@ -90,7 +90,7 @@ button
     border-radius: var(--radius-nav);
 
     padding: 18px 50px;
-    width: calc(100% - 32);
+    width: calc(100% - 32px);
 
     background-color: var(--cor-fundo);
 }
@@ -156,3 +156,32 @@ button
 }
 /* Fim Navegação Inferior */
 
+.btn-primario {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--cor-primaria);
+    color: var(--cor-texto-primario);
+    border-radius: var(--radius-btn-primario);
+    padding: clamp(10px, 2vw, 14px) clamp(16px, 3vw, 24px);
+}
+
+.cartao-resumo
+{
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+    min-width: 0;
+
+    padding: clamp(12px, 2vw, 20px);
+
+    border: var(--borda);
+    border-radius: var(--radius-card-pequeno);
+}
+
+.info-resumo
+{
+    font-size: 1.2em;
+    color: var(--cor-texto-secundario);
+}
