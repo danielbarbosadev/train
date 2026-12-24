@@ -40,11 +40,6 @@
     font-size: 1.2em;
 }
 
-.dados-usuario .email-usuario
-{
-    color: var(--cor-texto-secundario);
-}
-
 .btn-editar-perfil
 {
     border-radius: 50%;
@@ -68,10 +63,101 @@
     margin: 25px 0px;
 }
 
-.area-cartoes
+.area-cartoes-resumo
 {
     display: flex;
     gap: 12px;
     width: 100%;
     flex-wrap: wrap;
+}
+
+.historico-perfil
+{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.historico-perfil h2
+{
+    font-size: 1.5em;
+}
+
+.cartao-historico
+{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 25px;
+}
+
+.info-treino
+{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.area-dados-treino
+{
+    display: flex;
+    gap: 40px;
+    text-align: center;
+}
+
+.dados-treino
+{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.dados-treino span:first-child
+{
+    font-size: .8em;
+}
+
+.dados-treino span:last-child
+{
+    font-size: 1.1em;
+}
+
+.lista-exercicios
+{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.exercicio
+{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.exercicio h3
+{
+    font-size: 0.9em;
+}
+
+.img-exercicio
+{
+    background-color: var(--cor-fundo);
+    border: var(--borda);
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.ver-mais
+{
+    background: transparent;
+    color: var(--cor-texto-primario);
+
+    border: none;
+    align-self: flex-start;
+    font-size: .9em;
 }

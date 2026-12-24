@@ -11,7 +11,7 @@
     /* Paleta de Cores */
     --fonte: "Inter", system-ui, sans-serif;
     --cor-fundo: #1E1A1F;
-    --cor-fundo-destaque: #625F62;
+    --cor-fundo-destaque: #625f6222;
     --cor-primaria: #FF5722;
     --cor-destaque: #2D9CBD;
     --cor-texto-primario: #EDEDED;
@@ -22,7 +22,7 @@
     --borda: 1px solid var(--cor-borda);
     --radius-card-grande: 12px;
     --radius-card-pequeno: 8px;
-    --radius-nav: 30px;
+    --radius-nav: 50px;
     --radius-btn-primario: 8px;
 }
 
@@ -74,6 +74,11 @@ button
     cursor: pointer;
 }
 
+.texto-secundario
+{
+    color: var(--cor-texto-secundario);
+}
+
 /* Navegação Inferior */
 .nav-bottom
 {
@@ -89,7 +94,7 @@ button
     border: var(--borda);
     border-radius: var(--radius-nav);
 
-    padding: 18px 50px;
+    padding: 10px 50px;
     width: calc(100% - 32px);
 
     background-color: var(--cor-fundo);
@@ -99,7 +104,7 @@ button
 {
     display: flex;
     flex-direction: row;
-    gap: clamp(24px, 8vw, 48px);
+    gap: clamp(24px, 10vw, 48px);
     align-items: center;
 
     list-style: none;
@@ -166,6 +171,13 @@ button
     padding: clamp(10px, 2vw, 14px) clamp(16px, 3vw, 24px);
 }
 
+.cartao
+{
+    border: var(--borda);
+    border-radius: var(--radius-card-grande);
+    background-color: var(--cor-fundo-destaque);
+}
+
 .cartao-resumo
 {
     display: flex;
@@ -183,5 +195,4 @@ button
 .info-resumo
 {
     font-size: 1.2em;
-    color: var(--cor-texto-secundario);
 }
