@@ -1,42 +1,21 @@
-const paginaAtual = window.location.pathname.split("/").pop();
-const btnTreino = document.getElementById("treino")
-const btnProgresso = document.getElementById("progresso")
-const btnPerfil = document.getElementById("perfil")
-const txtTreino = document.getElementById("nome-treino")
-const txtProgresso = document.getElementById("nome-progresso")
-const txtPerfil = document.getElementById("nome-perfil")
+async function carregarNavegacao() {
+    const host = document.querySelector('#nav-container');
+    if (!host) return;
 
+    const response = await fetch(new URL('../components/bottom-nav.html', import.meta.url));
 
-
-function atualizarPagina() 
-{
-    switch (paginaAtual) 
-    {
-        case "index.html":
-            btnTreino.classList.add('ativo')
-            txtTreino.classList.add('ativo')
-        break;
-
-        case "bottom-nav.html":
-            btnProgresso.classList.add('ativo')
-            txtProgresso.classList.add('ativo')
-        break;
-
-        case "perfil.html":
-            btnPerfil.classList.add('ativo')
-            txtPerfil.classList.add('ativo')
-        break;
+    if (!response.ok) throw new Error('Não foi possível carregar a navegação.');
     
-        default:
-            alert("Pagina não encontrada")
-        break;
-    }
-}
+    host.innerHTML = await response.text();
 
-function inicializarIcones() 
-{
-    lucide.createIcons();
-}
+    const atual = location.pathname.split('/').pop() || 'index.html';
+    const mapa = {  'index.html': 'treino', 
+                    'progresso.html': 'progresso', 
+                    'perfil.html': 'perfil' 
+                };
 
-inicializarIcones();
-atualizarPagina();
+    host.querySelector('#' + (mapa[atual] || 'treino'))?.classList.add('ativo');
+    
+    if (window.lucide) lucide.createIcons({ root: host });
+}
+carregarNavegacao().catch(console.error);

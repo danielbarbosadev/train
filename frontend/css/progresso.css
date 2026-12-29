@@ -1,0 +1,110 @@
+.conteudo>header h1 {
+    display: flex;
+    align-items: center;
+    gap: 8px
+}
+
+.conteudo > header h1 svg {
+    width: 18px;
+    color: var(--cor-primaria)
+}
+
+.atividade {
+    padding: 13px 14px 12px;
+    min-height: 145px
+}
+
+.titulo-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center
+}
+
+.titulo-card h2 {
+    font-size: 13px
+}
+
+.titulo-card p {
+    font-size: 10px;
+    margin-top: 3px
+}
+
+.icone-grafico {
+    width: 28px;
+    height: 28px;
+    border: var(--borda);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: var(--cor-destaque)
+}
+
+.icone-grafico svg {
+    width: 16px
+}
+
+.sem-registro {
+    text-align: center;
+    color: var(--cor-texto-secundario);
+    font-size: 10px;
+    margin: 19px 0 13px
+}
+
+.grafico-vazio {
+    height: 34px;
+    position: relative
+}
+
+.linha-grafico {
+    border-top: 1px solid var(--cor-borda);
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 4px
+}
+
+.dias {
+    display: flex;
+    justify-content: space-between;
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    color: var(--cor-texto-secundario);
+    font-size: 9px
+}
+
+.secao-titulo {
+    margin-bottom: 9px
+}
+
+.area-cartoes-resumo strong {
+    font-size: 14px;
+    font-weight: 500
+}
+
+.volume {
+    padding: 13px 14px
+}
+
+.volume h2 {
+    font-size: 14px;
+    margin-bottom: 8px
+}
+
+.volume ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px
+}
+
+.volume li {
+    display: flex;
+    gap: 5px;
+    font-size: 13px
+}
+
+.volume strong {
+    font-weight: 500
+}

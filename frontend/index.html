@@ -1,12 +1,41 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../frontend/css/global.css">
-    <title>Train</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/treinos.css">
+    <title>Treinos | Train</title>
 </head>
+
 <body>
-    
+    <main class="conteudo">
+        <header class="cabecalho-pagina">
+            <h1><span class="marca">⌁</span> Treinos</h1><button class="btn-primario" type="button" id="novo-treino">+
+                Novo treino</button>
+        </header>
+        <section class="lista-treinos" aria-label="Meus treinos">
+            <article class="cartao cartao-treino"><button class="menu-treino"
+                    aria-label="Mais opções do Treino A">•••</button>
+                <h2>Treino A</h2>
+                <p class="texto-secundario">8 exercícios</p><button class="btn-primario iniciar">Iniciar treino</button>
+            </article>
+            <article class="cartao cartao-treino"><button class="menu-treino"
+                    aria-label="Mais opções do Treino B">•••</button>
+                <h2>Treino B</h2>
+                <p class="texto-secundario">8 exercícios</p><button class="btn-primario iniciar">Iniciar treino</button>
+            </article>
+            <article class="cartao cartao-treino"><button class="menu-treino"
+                    aria-label="Mais opções do Treino C">•••</button>
+                <h2>Treino C</h2>
+                <p class="texto-secundario">8 exercícios</p><button class="btn-primario iniciar">Iniciar treino</button>
+            </article>
+        </section>
+    </main>
+    <div id="nav-container"></div>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script type="module" src="js/nav-bottom.js"></script>
 </body>
+
 </html>

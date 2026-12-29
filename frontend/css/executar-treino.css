@@ -1,0 +1,114 @@
+.execucao {
+    padding-top: 24px
+}
+
+.execucao .cabecalho-pagina {
+    margin-bottom: 12px
+}
+
+.execucao .cabecalho-pagina h1 {
+    font-size: 17px
+}
+
+.execucao .btn-primario {
+    font-size: 10px;
+    padding: 6px 12px
+}
+
+.indicadores {
+    margin-bottom: 10px
+}
+
+.indicadores .cartao-resumo {
+    padding: 7px 8px
+}
+
+.indicadores strong {
+    font-size: 12px;
+    font-weight: 500
+}
+
+.lista-exercicios-execucao {
+    display: flex;
+    flex-direction: column;
+    gap: 9px
+}
+
+.exercicio-aberto {
+    padding: 12px 10px;
+    border-color: var(--cor-primaria);
+    min-height: 105px
+}
+
+.cabecalho-exercicio {
+    display: flex;
+    align-items: center;
+    gap: 8px
+}
+
+.cabecalho-exercicio h2 {
+    font-size: 12px;
+    font-weight: 500
+}
+
+.cabecalho-exercicio p {
+    font-size: 8px;
+    color: var(--cor-primaria);
+    margin-top: 2px
+}
+
+.icone-exercicio {
+    width: 25px;
+    height: 25px;
+    border: 1px solid var(--cor-borda);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: var(--cor-primaria);
+    flex-shrink: 0
+}
+
+.icone-exercicio svg {
+    width: 14px;
+    height: 14px
+}
+
+.separador {
+    height: 1px;
+    background: var(--cor-borda);
+    margin: 8px 0
+}
+
+.sem-serie {
+    font-size: 9px;
+    margin-bottom: 8px
+}
+
+.btn-adicionar {
+    border: 1px solid var(--cor-primaria);
+    border-radius: 7px;
+    background: transparent;
+    color: var(--cor-primaria);
+    padding: 4px 8px;
+    font-size: 9px
+}
+
+.exercicio-fechado {
+    height: 38px;
+    width: 100%;
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-align: left;
+    font-size: 11px
+}
+
+.exercicio-fechado>span:nth-child(2) {
+    flex: 1
+}
+
+.exercicio-fechado>svg {
+    width: 14px;
+    color: var(--cor-texto-secundario)
+}

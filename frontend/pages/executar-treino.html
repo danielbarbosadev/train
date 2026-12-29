@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/executar-treino.css">
+    <title>Treino em andamento | Train</title>
+</head>
+
+<body>
+    <main class="conteudo execucao">
+        <header class="cabecalho-pagina">
+            <h1>Treino em andamento</h1><button class="btn-primario" type="button" id="finalizar">Finalizar</button>
+        </header>
+        <section class="area-cartoes-resumo indicadores">
+            <article class="cartao-resumo">
+                <h3>Duração</h3><strong>00:00</strong>
+            </article>
+            <article class="cartao-resumo">
+                <h3>Séries</h3><strong>0</strong>
+            </article>
+            <article class="cartao-resumo">
+                <h3>Volume</h3><strong>0</strong>
+            </article>
+        </section>
+        <section class="lista-exercicios-execucao">
+            <article class="cartao exercicio-aberto">
+                <div class="cabecalho-exercicio"><span class="icone-exercicio"><i data-lucide="dumbbell"></i></span>
+                    <div>
+                        <h2>Exercício 1</h2>
+                        <p>Exercício atual</p>
+                    </div>
+                </div>
+                <div class="separador"></div>
+                <p class="texto-secundario sem-serie">Nenhuma série registrada</p><button class="btn-adicionar"
+                    type="button">+ Adicionar série</button>
+            </article>
+            <button class="cartao exercicio-fechado" type="button"><span class="icone-exercicio"><i
+                        data-lucide="dumbbell"></i></span><span>Exercício 2</span><i
+                    data-lucide="chevron-right"></i></button>
+            <button class="cartao exercicio-fechado" type="button"><span class="icone-exercicio"><i
+                        data-lucide="dumbbell"></i></span><span>Exercício 3</span><i
+                    data-lucide="chevron-right"></i></button>
+            <button class="cartao exercicio-fechado" type="button"><span class="icone-exercicio"><i
+                        data-lucide="dumbbell"></i></span><span>Exercício 4</span><i
+                    data-lucide="chevron-right"></i></button>
+            <button class="cartao exercicio-fechado" type="button"><span class="icone-exercicio"><i
+                        data-lucide="dumbbell"></i></span><span>Exercício 5</span><i
+                    data-lucide="chevron-right"></i></button>
+        </section>
+    </main>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="../js/utils/icones.js"></script>
+</body>
+
+</html>

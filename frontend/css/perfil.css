@@ -1,163 +1,153 @@
-.conteudo
-{
-    padding: 30px 15px;
-}
-
-.cabecalho-info-perfil
-{
+.cabecalho-info-perfil {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: clamp(5px, 1vw, 10px);
+    gap: 10px;
+    border-bottom: 1px solid var(--cor-borda);
+    padding: 10px 0 15px
 }
 
-.info-usuario
-{
+.info-usuario {
     display: flex;
     align-items: center;
-    gap: 15px;
-}
-
-.foto-perfil
-{
-   background-color: var(--cor-primaria);
-   width: 80px;
-   height: 80px;
-   border-radius: 50%;
-   overflow: hidden;
-   flex-shrink: 0;
-}
-
-.dados-usuario
-{
-    display: flex;
-    flex-direction: column;
-    gap: 5px;
-}
-
-.dados-usuario .nome-usuario
-{
-    font-size: 1.2em;
-}
-
-.btn-editar-perfil
-{
-    border-radius: 50%;
-    padding: clamp(8px, 2vw, 14px) clamp(10px, 1vw, 20px);
-
-    width: 40px;
-    height: 40px;
-}
-
-.resumo-perfil
-{
-    display: flex;
-    flex-direction: column;
-
-    border-top: var(--borda);
-    border-bottom: var(--borda);
-
-    padding: 20px 0px;
-    gap: 15px;
-
-    margin: 25px 0px;
-}
-
-.area-cartoes-resumo
-{
-    display: flex;
     gap: 12px;
-    width: 100%;
-    flex-wrap: wrap;
+    min-width: 0
 }
 
-.historico-perfil
-{
+.foto-perfil {
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: var(--cor-primaria);
+    font-size: 20px
+}
+
+.dados-usuario {
     display: flex;
     flex-direction: column;
-    gap: 15px;
+    gap: 2px;
+    min-width: 0
 }
 
-.historico-perfil h2
-{
-    font-size: 1.5em;
+.nome-usuario {
+    font-size: 12px
 }
 
-.cartao-historico
-{
+.email-usuario {
+    font-size: 8px
+}
+
+.btn-editar-perfil {
+    padding: 5px 12px;
+    font-size: 10px
+}
+
+.resumo-perfil {
+    padding: 13px 0 8px;
+    border-bottom: 1px solid var(--cor-borda);
     display: flex;
     flex-direction: column;
-    gap: 20px;
-    padding: 25px;
+    gap: 10px;
+    margin-bottom: 12px
 }
 
-.info-treino
-{
+.resumo-perfil h2,
+.historico-perfil>h2 {
+    font-size: 14px
+}
+
+.cartao-resumo {
+    padding: 6px 8px;
+    gap: 2px
+}
+
+.cartao-resumo h3 {
+    font-size: 8px
+}
+
+.cartao-resumo span {
+    font-size: 10px
+}
+
+.historico-perfil {
     display: flex;
     flex-direction: column;
-    gap: 15px;
+    gap: 9px
 }
 
-.area-dados-treino
-{
-    display: flex;
-    gap: 40px;
-    text-align: center;
-}
-
-.dados-treino
-{
+.cartao-historico {
+    padding: 12px;
     display: flex;
     flex-direction: column;
-    gap: 5px;
+    gap: 12px
 }
 
-.dados-treino span:first-child
-{
-    font-size: .8em;
+.titulo-treino h3 {
+    font-size: 11px
 }
 
-.dados-treino span:last-child
-{
-    font-size: 1.1em;
+.data-treino {
+    display: block;
+    font-size: 7px;
+    margin-top: 2px
 }
 
-.lista-exercicios
-{
+.info-treino {
     display: flex;
     flex-direction: column;
-    gap: 15px;
+    gap: 9px
 }
 
-.exercicio
-{
+.area-dados-treino {
+    display: flex;
+    gap: 20px
+}
+
+.dados-treino {
+    display: flex;
+    flex-direction: column;
+    gap: 2px
+}
+
+.dados-treino span {
+    font-size: 7px;
+    color: var(--cor-texto-secundario)
+}
+
+.dados-treino strong {
+    font-size: 9px;
+    font-weight: 500
+}
+
+.lista-exercicios {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    list-style: none
+}
+
+.exercicio {
     display: flex;
     align-items: center;
-    gap: 15px;
+    gap: 8px;
+    font-size: 8px
 }
 
-.exercicio h3
-{
-    font-size: 0.9em;
-}
-
-.img-exercicio
-{
-    background-color: var(--cor-fundo);
-    border: var(--borda);
-    width: 65px;
-    height: 65px;
-    border-radius: 50%;
-    overflow: hidden;
+.img-exercicio {
+    width: 25px;
+    height: 25px;
     flex-shrink: 0;
+    border: 1px solid var(--cor-borda);
+    border-radius: 50%;
+    background: var(--cor-fundo)
 }
 
-.ver-mais
-{
-    background: transparent;
-    color: var(--cor-texto-primario);
-
-    border: none;
+.ver-mais {
     align-self: flex-start;
-    font-size: .9em;
+    border: 0;
+    background: transparent;
+    font-size: 8px
 }

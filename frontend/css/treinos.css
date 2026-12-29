@@ -1,0 +1,57 @@
+.lista-treinos {
+    display: flex;
+    flex-direction: column;
+    gap: 16px
+}
+
+.cartao-treino {
+    position: relative;
+    min-height: 126px;
+    padding: 17px 14px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px
+}
+
+.cartao-treino h2 {
+    font-size: 15px;
+    font-weight: 500
+}
+
+.cartao-treino p {
+    font-size: 11px
+}
+
+.cartao-treino .iniciar {
+    margin-top: 7px
+}
+
+.menu-treino {
+    position: absolute;
+    right: 12px;
+    top: 12px;
+    width: 28px;
+    height: 28px;
+    border: var(--borda);
+    border-radius: 50%;
+    background: var(--cor-fundo);
+    font-size: 12px;
+    letter-spacing: 1px
+}
+
+.marca {
+    color: var(--cor-primaria);
+    font-size: 22px
+}
+
+@media(min-width:600px) {
+    .lista-treinos {
+        gap: 18px
+    }
+
+    .cartao-treino {
+        min-height: 140px;
+        padding: 20px
+    }
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/progresso.css">
+    <title>Progresso | Train</title>
+</head>
+
+<body>
+    <main class="conteudo">
+        <header class="cabecalho-pagina">
+            <h1><i data-lucide="chart-no-axes-combined"></i> Progresso</h1>
+        </header>
+        <section class="cartao atividade">
+            <div class="titulo-card">
+                <div>
+                    <h2>Atividade semanal</h2>
+                    <p class="texto-secundario">Treinos concluídos</p>
+                </div><span class="icone-grafico"><i data-lucide="chart-no-axes-combined"></i></span>
+            </div>
+            <p class="sem-registro">Nenhum treino registrado</p>
+            <div class="grafico-vazio">
+                <div class="linha-grafico"></div>
+                <div class="dias">
+                    <span>Seg</span><span>Ter</span><span>Qua</span><span>Qui</span><span>Sex</span><span>Sáb</span><span>Dom</span>
+                </div>
+            </div>
+        </section>
+        <section class="secao">
+            <h2 class="secao-titulo">Resumo</h2>
+            <div class="area-cartoes-resumo">
+                <article class="cartao-resumo">
+                    <h3>Duração</h3><strong>00:00</strong>
+                </article>
+                <article class="cartao-resumo">
+                    <h3>Séries</h3><strong>0</strong>
+                </article>
+                <article class="cartao-resumo">
+                    <h3>Volume</h3><strong>0</strong>
+                </article>
+            </div>
+        </section>
+        <section class="cartao volume secao">
+            <h2>Volume Semanal</h2>
+            <ul>
+                <li><span>Peito</span><strong>12</strong></li>
+                <li><span>Costas</span><strong>12</strong></li>
+                <li><span>Quadríceps</span><strong>4</strong></li>
+            </ul>
+        </section>
+    </main>
+    <div id="nav-container"></div>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script type="module" src="../js/nav-bottom.js"></script>
+    <script src="../js/utils/icones.js"></script>
+</body>
+
+</html>
